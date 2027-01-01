@@ -236,7 +236,7 @@ export default function GalleryShowcase() {
           {/* Top Bar */}
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-6xl flex items-center justify-between gap-3"
+            className="w-full max-w-6xl flex items-center justify-between gap-4"
           >
             <div className="text-xs uppercase tracking-[0.14em] text-stone-300 flex items-center gap-3">
               <span className="font-medium text-white">
@@ -248,36 +248,14 @@ export default function GalleryShowcase() {
               </span>
             </div>
 
-            <div className="flex items-center gap-2.5">
-              <a
-                href={`https://wa.me/905374959077?text=${encodeURIComponent(
-                  `Merhaba, sitenizdeki ${activeCategory.name} 0${lightboxIndex + 1} çalışmanız hakkında bilgi ve fiyat teklifi almak istiyorum.`
-                )}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-3.5 sm:px-4 h-10 rounded-lg bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs sm:text-sm font-medium transition-colors shadow-xs"
-              >
-                <svg
-                  className="w-4 h-4 shrink-0"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.45 9.87-9.91 9.87Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
-                </svg>
-                <span className="hidden sm:inline">Bu Model İçin Bilgi Al</span>
-                <span className="sm:hidden">Bilgi Al</span>
-              </a>
-
-              <button
-                type="button"
-                onClick={closeLightbox}
-                aria-label="Kapat"
-                className="w-10 h-10 rounded-lg border border-white/25 text-white hover:bg-oak hover:border-oak transition-colors flex items-center justify-center cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
+            <button
+              type="button"
+              onClick={closeLightbox}
+              aria-label="Kapat"
+              className="w-10 h-10 rounded-lg border border-white/25 text-white hover:bg-oak hover:border-oak transition-colors flex items-center justify-center cursor-pointer"
+            >
+              <X className="w-5 h-5" />
+            </button>
           </div>
 
           {/* Main Image & Prev/Next Controls */}
