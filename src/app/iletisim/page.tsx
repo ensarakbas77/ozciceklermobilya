@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MapPin, Phone, Mail, ShoppingBag } from "lucide-react";
+import { MapPin, Phone, Mail, ShoppingBag, Navigation } from "lucide-react";
 import { SITE_INFO } from "@/data/siteData";
 import ContactFormPreview from "@/components/ContactFormPreview";
 
@@ -131,7 +131,7 @@ export default function ContactPage() {
       {/* 2. Framed Google Map */}
       <section className="w-full bg-white py-14 lg:py-16 border-t border-stone-200">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-1.5">
               <p className="text-xs uppercase tracking-[0.14em] text-oak font-semibold">
                 Atölye ve Mağaza
@@ -139,8 +139,17 @@ export default function ContactPage() {
               <h2 className="font-display text-2xl sm:text-3xl text-walnut font-medium">
                 Mağaza Konumumuz
               </h2>
+              <p className="text-sm text-muted">{SITE_INFO.address}</p>
             </div>
-            <p className="text-sm text-muted">{SITE_INFO.address}</p>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=40.691753,29.620292"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-walnut hover:bg-oak text-white text-sm font-medium transition-colors self-start sm:self-auto shrink-0"
+            >
+              <Navigation className="w-4 h-4" />
+              <span>Yol Tarifi Al</span>
+            </a>
           </div>
 
           <div className="rounded-xl overflow-hidden border border-stone-200 shadow-xs bg-stone-100">
