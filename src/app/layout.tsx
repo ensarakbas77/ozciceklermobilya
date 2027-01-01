@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import SiteChrome from "@/components/SiteChrome";
 
 const playfair = Playfair_Display({
@@ -49,6 +51,8 @@ export default function RootLayout({
     <html lang="tr" className={`${playfair.variable} ${jakarta.variable}`}>
       <body className="min-h-screen w-full flex flex-col bg-white text-ink selection:bg-oak/20 selection:text-walnut">
         <SiteChrome>{children}</SiteChrome>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
